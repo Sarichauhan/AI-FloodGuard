@@ -60,11 +60,11 @@ water_level = st.number_input(
 )
 
 if st.button("Check Flood Risk"):
-if water_level < 50:
+   if water_level < 50:
     st.success("LOW RISK - Water level is safe.")
-elif water_level < 80:
+   elif water_level < 80:
     st.warning("MODERATE RISK - Stay alert!")
-else:
+   else:
     st.error("HIGH RISK - Flood danger! Take precautions.")
         st.header("🚨 Emergency Flood Alert System")
 
