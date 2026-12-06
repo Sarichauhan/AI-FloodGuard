@@ -70,10 +70,10 @@ else:
 
 if st.button("Generate Emergency Alert"):
 
-    if water_level < 30:
+    if water_level < 50:
         st.success("All Clear! No immediate flood danger.")
 
-    elif water_level < 60:
+    elif water_level < 80:
         st.warning("WARNING! Water level is rising. Stay alert.")
 
     else:
