@@ -66,7 +66,8 @@ if st.button("Check Flood Risk"):
     st.warning("MODERATE RISK - Stay alert!")
    else:
     st.error("HIGH RISK - Flood danger! Take precautions.")
-        st.header("🚨 Emergency Flood Alert System")
+    
+st.header("🚨 Emergency Flood Alert System")
 
 if st.button("Generate Emergency Alert"):
 
