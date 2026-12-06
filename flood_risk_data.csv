@@ -1,0 +1,9 @@
+Time_minutes,Water_level_cm,Rise_since_previous_cm,status,Flood_Risk
+0,35,0,SAFE,Medium Risk
+10,38,3,SAFE,Medium Risk
+20,42,4,SAFE,Medium Risk
+30,48,6,SAFE,Medium Risk
+40,55,7,SAFE,Medium Risk
+50,60,5,SAFE,High Risk
+60,68,8,SAFE,High Risk
+70,72,4,WARNING !,High Risk

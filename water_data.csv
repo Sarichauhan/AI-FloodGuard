@@ -1,0 +1,9 @@
+Time_minutes,Water_level_cm,Rise_since_previous_cm,status
+0,35,0,SAFE
+10,38,3,SAFE
+20,42,4,SAFE
+30,48,6,SAFE
+40,55,7,SAFE
+50,60,5,SAFE
+60,68,8,SAFE
+70,72,4,WARNING !
