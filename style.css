@@ -1,0 +1,119 @@
+
+/* AI FLOODGUARD - DARK BLUE THEME */
+
+.stApp {
+    background: linear-gradient(135deg, #061629, #0b2545);
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* Main headings */
+h1, h2, h3 {
+    color: #55c8ff !important;
+    font-weight: bold;
+}
+
+/* Normal text */
+p, label, span {
+    color: #e1efff;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background: #12385c;
+    padding: 22px;
+    border-radius: 15px;
+    border: 1px solid #2475a8;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.3);
+}
+
+/* Metric values */
+[data-testid="stMetricValue"] {
+    color: #50d9ff !important;
+}
+
+/* Buttons */
+.stButton button {
+    background: linear-gradient(90deg, #087ed0, #00b4db);
+    color: white !important;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 22px;
+    font-weight: bold;
+}
+
+.stButton button:hover {
+    background: #00c6ff;
+    transform: scale(1.03);
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: #09213b;
+}
+
+/* Alerts */
+[data-testid="stAlert"] {
+    background: #12385c;
+    border-radius: 12px;
+}
+
+/* Data tables */
+[data-testid="stDataFrame"] {
+    border: 1px solid #2475a8;
+    border-radius: 10px;
+}
+
+/* Graph containers */
+[data-testid="stPlotlyChart"],
+[data-testid="stVegaLiteChart"],
+[data-testid="stArrowVegaLiteChart"] {
+    background: #102c4b;
+    border-radius: 12px;
+    padding: 10px;
+}
+
+/* Dividers */
+hr {
+    border-color: #28618a;
+}
+
+/* FIX EMERGENCY ALERT TEXT VISIBILITY */
+
+[data-testid="stAlert"] {
+    background-color: #12385c !important;
+    border: 1px solid #2475a8 !important;
+    border-radius: 12px;
+}
+
+[data-testid="stAlert"] * {
+    color: #ffffff !important;
+    background-color: transparent !important;
+}
+
+
+/* BEAUTIFUL AI FLOODGUARD GRAPHS */
+
+[data-testid="stPlotlyChart"],
+[data-testid="stVegaLiteChart"],
+[data-testid="stArrowVegaLiteChart"] {
+    background: linear-gradient(145deg, #09213b, #12385c) !important;
+    border: 1px solid #00cfff !important;
+    border-radius: 18px !important;
+    padding: 15px !important;
+    box-shadow: 0 0 18px rgba(0, 217, 255, 0.18);
+}
+
+[data-testid="stLineChart"],
+[data-testid="stVegaLiteChart"] {
+    border-radius: 18px;
+}
+
+[data-testid="stPlotlyChart"] * {
+    color: #ffffff !important;
+}
+
+h2, h3 {
+    color: #55d9ff !important;
+}
+
